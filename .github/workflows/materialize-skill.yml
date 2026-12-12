@@ -1,0 +1,51 @@
+name: Materialize skill payload
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  materialize:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Check payload
+        id: payload
+        shell: bash
+        run: |
+          set -euo pipefail
+          if compgen -G ".skill-payload-*.b64" > /dev/null; then
+            echo "found=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "found=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Extract exact skill files
+        if: steps.payload.outputs.found == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          cat .skill-payload-*.b64 | base64 -d > /tmp/skill.tar.xz
+          tar -xJf /tmp/skill.tar.xz -C .
+          rm -f .skill-payload-*.b64
+          rm -f .bootstrap
+          rm -f .github/workflows/materialize-skill.yml
+
+      - name: Commit exact package
+        if: steps.payload.outputs.found == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "feat: initial release v1.0.0"
+          git push origin HEAD:main
