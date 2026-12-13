@@ -2,7 +2,7 @@
 
 Pedir um backend genérico para uma IA costuma render código que roda bonito na máquina local e quebra na primeira semana em produção. Faltam validação na borda, filtro de `tenant_id` nas queries, chave de idempotência no webhook de pagamento e índice no banco. Na primeira rajada de tráfego ou reenvio do gateway, o estoque fica negativo, a cobrança Pix dispara duas vezes ou o servidor trava tentando gerar um export dentro da requisição HTTP.
 
-A `construir-backend` é uma **Agent Skill** em português do Brasil (padrão aberto `SKILL.md`) que projeta, constrói, provisiona em serviços externos e endurece backends prontos para produção. Ela cobre desde APIs web e SaaS B2B até apps mobile offline-first, e-commerce com Pix e servidores de jogos, carregando apenas os módulos exigidos pela tarefa.
+A `construir-backend-e-apis` é uma **Agent Skill** em português do Brasil (padrão aberto `SKILL.md`) que projeta, constrói, provisiona em serviços externos e endurece backends prontos para produção. Ela cobre desde APIs web e SaaS B2B até apps mobile offline-first, e-commerce com Pix e servidores de jogos, carregando apenas os módulos exigidos pela tarefa.
 
 ## Por que entrega backends que aguentam produção
 
@@ -33,12 +33,12 @@ A `construir-backend` é uma **Agent Skill** em português do Brasil (padrão ab
 
 ## Quando não usar
 
-Use `criar-site-e-app` para design e interface visual, `programar-e-planejar` para correções cirúrgicas ou TDD pontual, `cyclic-worker-team` para auditar e endurecer em ciclos um backend ou billing que já existe em produção, e `work-brainstorm` para ideação aberta antes de escolher a arquitetura.
+Use `criar-sites-e-web-apps` para design e interface visual, `engenharia-e-codigo-limpo` para correções cirúrgicas ou TDD pontual, `cyclic-worker-team` para auditar e endurecer em ciclos um backend ou billing que já existe em produção, e `work-brainstorm` para ideação aberta antes de escolher a arquitetura.
 
 ## Estrutura da skill
 
 ```text
-construir-backend/
+construir-backend-e-apis/
 ├── SKILL.md
 ├── README.md
 ├── LICENSE
@@ -69,14 +69,14 @@ construir-backend/
 
 ## Instalação e uso
 
-Funciona em qualquer agente compatível com Agent Skills que tenha leitura/escrita de arquivos e terminal (com suporte opcional a servidores MCP, CLIs e Computer Use para provisionamento externo). Baixe `construir-backend.zip` na aba Releases e importe pela interface de skills, ou copie a pasta `construir-backend/` para o diretório de skills do seu agente:
+Funciona em qualquer agente compatível com Agent Skills que tenha leitura/escrita de arquivos e terminal (com suporte opcional a servidores MCP, CLIs e Computer Use para provisionamento externo). Baixe `construir-backend-e-apis.zip` na aba Releases e importe pela interface de skills, ou copie a pasta `construir-backend-e-apis/` para o diretório de skills do seu agente:
 
 - **Chats e apps com suporte a Agent Skills (upload do `.zip`):** Claude (Claude.ai), Gemini (web e Chrome), ChatGPT (planos com Skills) e Grok Build
-- **Claude Code:** `~/.claude/skills/construir-backend` ou `.claude/skills/construir-backend`
-- **Google Antigravity, Codex, Grok Build, OpenCode, Roo Code e padrão aberto:** `.agents/skills/construir-backend`
-- **Cursor:** `.cursor/skills/construir-backend`
-- **GitHub Copilot e VS Code:** `.github/skills/construir-backend`
-- **Gemini CLI:** `~/.gemini/skills/construir-backend` ou `.gemini/skills/construir-backend`
+- **Claude Code:** `~/.claude/skills/construir-backend-e-apis` ou `.claude/skills/construir-backend-e-apis`
+- **Google Antigravity, Codex, Grok Build, OpenCode, Roo Code e padrão aberto:** `.agents/skills/construir-backend-e-apis`
+- **Cursor:** `.cursor/skills/construir-backend-e-apis`
+- **GitHub Copilot e VS Code:** `.github/skills/construir-backend-e-apis`
+- **Gemini CLI:** `~/.gemini/skills/construir-backend-e-apis` ou `.gemini/skills/construir-backend-e-apis`
 
 Se o repositório estiver vazio e você não escolher uma stack, a skill adota TypeScript, Fastify (ou Hono em edge), Drizzle e PostgreSQL, registra a escolha em uma linha e começa a construir.
 

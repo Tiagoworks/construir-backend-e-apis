@@ -39,7 +39,7 @@ Nunca faça streaming de uploads grandes atravessando a RAM do servidor da API.
 
 ## E-mail Transacional
 
-Para codificação visual de templates HTML responsivos (Outlook MSO/VML, dark mode e compatibilidade de clientes), delegue para `criar-site-e-app`; mantenha aqui apenas o disparo e a infraestrutura de entrega no servidor.
+Para codificação visual de templates HTML responsivos (Outlook MSO/VML, dark mode e compatibilidade de clientes), delegue para `criar-sites-e-web-apps`; mantenha aqui apenas o disparo e a infraestrutura de entrega no servidor.
 
 - **Provedores:** **Resend** (DX moderna, ótimo para times Node/TS), **Postmark** (entregabilidade transacional rigorosa e baixa latência) e **Amazon SES** (menor custo em alto volume com controle de IP/reputação).
 - **Fora do caminho crítico síncrono:** enfileire todo disparo de e-mail para execução em worker. Se um fluxo exigir envio imediato (ex.: código OTP), imponha timeout curto (3 s a 5 s) com fallback para fila, sem nunca bloquear o cadastro ou pagamento por lentidão do provedor SMTP/HTTP.

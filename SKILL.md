@@ -1,5 +1,5 @@
 ---
-name: construir-backend
+name: construir-backend-e-apis
 description: >-
   Agent Skill para projetar, construir, integrar, configurar via MCP, CLI ou Computer Use e endurecer
   backends em Node/TS (Express, Next.js API, NestJS, Fastify, Hono, Drizzle, Prisma),
@@ -9,8 +9,8 @@ description: >-
   Firebase, Convex, PocketBase, Cloudflare Workers/D1/R2, Vercel, pagamentos (Stripe, PayPal,
   Mercado Pago, PagBank, Pagar.me, Asaas, AbacatePay, Pix), jogos (casuais/IAP/SSV até Colyseus,
   Nakama, Agones/MMO) e deploy. Inclui modo autônomo multi-agente para backends em construção ou
-  integração. Não acione para design visual (criar-site-e-app), fix cirúrgico ou TDD pontual
-  (programar-e-planejar), auditoria/endurecimento multi-ciclo de backend ou billing existente
+  integração. Não acione para design visual (criar-sites-e-web-apps), fix cirúrgico ou TDD pontual
+  (engenharia-e-codigo-limpo), auditoria/endurecimento multi-ciclo de backend ou billing existente
   (cyclic-worker-team) ou ideação (work-brainstorm).
 license: MIT
 metadata:
@@ -264,7 +264,7 @@ Projete, construa, integre, configure em serviços externos e endureça backends
 
 1. **Inspecione antes de perguntar:** leia arquivos existentes, variáveis de ambiente, MCPs conectados e CLIs disponíveis; se o repositório estiver vazio e o usuário não escolher stack, adote **TypeScript + Fastify (ou Hono em edge) + Drizzle + PostgreSQL** e registre a premissa em 1 linha.
 2. **Pergunte só diante de bloqueio real:** no máximo 3 perguntas objetivas quando faltar credencial, provedor pago, regra de negócio incompatível ou confirmação humana obrigatória (login/2FA, gasto pago, ação destrutiva ou virada para `Live`/`Production`).
-3. **Fronteiras:** delegue visual para `criar-site-e-app`, fix cirúrgico ou TDD pontual para `programar-e-planejar`, auditoria/endurecimento multi-ciclo de backend, billing ou repositório já existente para `cyclic-worker-team` (mantendo o modo multi-agente desta skill restrito a backends em construção ou integração) e ideação para `work-brainstorm`.
+3. **Fronteiras:** delegue visual para `criar-sites-e-web-apps`, fix cirúrgico ou TDD pontual para `engenharia-e-codigo-limpo`, auditoria/endurecimento multi-ciclo de backend, billing ou repositório já existente para `cyclic-worker-team` (mantendo o modo multi-agente desta skill restrito a backends em construção ou integração) e ideação para `work-brainstorm`.
 
 ## 2. Roteamento Mínimo Sob Demanda (22 Módulos)
 
