@@ -1,6 +1,6 @@
 # Pagamentos Internacionais: Stripe, PayPal e Webhooks
 
-Trate todo fluxo de billing de forma defensiva contra falhas de rede, reenvio de eventos e fechamento precoce do navegador. Para gateways brasileiros e Pix (Mercado Pago, PagBank, Pagar.me, Asaas e AbacatePay), carregue `21-pagamentos-pix-e-gateways-br.md`.
+Trate todo fluxo de billing de forma defensiva contra falhas de rede, reenvio de eventos e fechamento precoce do navegador. Para gateways brasileiros e Pix (Mercado Pago, PagBank, Pagar.me, Asaas e AbacatePay), carregue `sub/21-pagamentos-pix-e-gateways-br.md`.
 
 ## 1. Padrões Universais de Billing Seguro
 

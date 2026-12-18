@@ -1,17 +1,6 @@
 ---
 name: construir-backend-e-apis
-description: >-
-  Agent Skill para projetar, construir, integrar, configurar via MCP, CLI ou Computer Use e endurecer
-  backends em Node/TS (Express, Next.js API, NestJS, Fastify, Hono, Drizzle, Prisma),
-  Python (FastAPI, Django, Flask), C# (ASP.NET Core), Java (Spring Boot), PHP (Laravel) e Go; auth,
-  SaaS B2B (orgs, API keys, SSO/SCIM, LGPD, busca, webhooks saída), mobile offline-first, e-commerce
-  (estoque, split, ledger, NF-e), bancos (PostgreSQL, Supabase, Neon, MySQL, SQLite, MongoDB),
-  Firebase, Convex, PocketBase, Cloudflare Workers/D1/R2, Vercel, pagamentos (Stripe, PayPal,
-  Mercado Pago, PagBank, Pagar.me, Asaas, AbacatePay, Pix), jogos (casuais/IAP/SSV até Colyseus,
-  Nakama, Agones/MMO) e deploy. Inclui modo autônomo multi-agente para backends em construção ou
-  integração. Não acione para design visual (criar-sites-e-web-apps), fix cirúrgico ou TDD pontual
-  (engenharia-e-codigo-limpo), auditoria/endurecimento multi-ciclo de backend ou billing existente
-  (cyclic-worker-team) ou ideação (work-brainstorm).
+description: "Skill Agent Construir Backend e APIs: arquiteta, constrói e endurece APIs, bancos, auth, SaaS, e-commerce, pagamentos (Stripe/Pix/MP), tempo real, MCP/CLI, jogos e deploy em Node/TS, Python, Go, Java, C# e PHP. Otimizada para economia de janela de contexto (carregamento progressivo). Não use para UI (criar-sites-e-web-apps), fix pontual (engenharia-e-codigo-limpo) nem auditoria multi-ciclo."
 license: MIT
 metadata:
   contextual_resources:
@@ -34,7 +23,7 @@ metadata:
       triggers:
         - criar login
         - login com google
-        - sistema de autenticacao
+        - sistema de autenticação
         - sistema de autenticação
         - proteger api
         - controle de acesso rbac
@@ -48,13 +37,13 @@ metadata:
         - configurar supabase
         - configurar neon
         - otimizar query lenta
-        - criar migracao sql
+        - criar migração sql
         - criar migração sql
         - postgresql
         - supabase
         - neon postgres
         - row level security
-    - path: references/04-firebase-convex-e-baas.md
+    - path: references/sub/04-firebase-convex-e-baas.md
       triggers:
         - configurar firebase
         - criar backend firebase
@@ -102,14 +91,14 @@ metadata:
         - websocket backend
         - sse streaming
         - proxy llm
-    - path: references/09-protocolo-parada-subagentes.md
+    - path: references/sub/09-protocolo-parada-subagentes.md
       triggers:
         - construir backend completo
         - backend autonomo
         - backend autônomo
         - subagentes backend
         - protocolo de parada backend
-    - path: references/10-stacks-enterprise-go-php-e-bancos.md
+    - path: references/sub/10-stacks-enterprise-go-php-e-bancos.md
       triggers:
         - criar backend java
         - criar backend csharp
@@ -122,7 +111,7 @@ metadata:
         - mongodb backend
         - mysql backend
         - turso libsql
-    - path: references/11-computer-use-e-operacao-em-paineis.md
+    - path: references/sub/11-computer-use-e-operacao-em-paineis.md
       triggers:
         - configurar painel cloud
         - configurar webhook no painel
@@ -131,7 +120,7 @@ metadata:
         - configurar oauth console
         - mcp backend
         - computer use backend
-    - path: references/12-jogos-casuais-turnos-e-economia.md
+    - path: references/sub/12-jogos-casuais-turnos-e-economia.md
       triggers:
         - criar jogo casual
         - criar jogo por turnos
@@ -141,7 +130,7 @@ metadata:
         - recompensa de anuncio ssv
         - cloud save jogo
         - admob ssv
-    - path: references/13-jogos-multiplayer-tempo-real-web-indie.md
+    - path: references/sub/13-jogos-multiplayer-tempo-real-web-indie.md
       triggers:
         - criar jogo multiplayer
         - criar jogo io
@@ -152,7 +141,7 @@ metadata:
         - nakama
         - playfab
         - epic online services
-    - path: references/14-jogos-complexos-frotas-mmo-e-liveops.md
+    - path: references/sub/14-jogos-complexos-frotas-mmo-e-liveops.md
       triggers:
         - criar servidor fps
         - criar battle royale
@@ -164,7 +153,7 @@ metadata:
         - open match
         - hathora
         - aws gamelift
-    - path: references/15-saas-b2b-orgs-api-keys-sso-e-flags.md
+    - path: references/sub/15-saas-b2b-orgs-api-keys-sso-e-flags.md
       triggers:
         - criar saas b2b
         - sistema de organizacoes
@@ -175,7 +164,7 @@ metadata:
         - scim backend
         - feature flag backend
         - impersonation suporte
-    - path: references/16-webhooks-saida-e-notificacoes-multicanal.md
+    - path: references/sub/16-webhooks-saida-e-notificacoes-multicanal.md
       triggers:
         - enviar webhook para clientes
         - sistema de notificacoes
@@ -187,7 +176,7 @@ metadata:
         - outbox pattern
         - whatsapp cloud api
         - evolution api
-    - path: references/17-busca-avancada-hibrida-e-exports.md
+    - path: references/sub/17-busca-avancada-hibrida-e-exports.md
       triggers:
         - criar busca avancada
         - criar busca avançada
@@ -198,18 +187,18 @@ metadata:
         - exportar xlsx pdf backend
         - meilisearch
         - typesense
-    - path: references/18-lgpd-gdpr-audit-log-e-ciclo-de-vida-dados.md
+    - path: references/sub/18-lgpd-gdpr-audit-log-e-ciclo-de-vida-dados.md
       triggers:
         - adequar backend lgpd
         - direito ao esquecimento
         - criar audit log
-        - anonimizar dados usuario
+        - anonimizar dados usuário
         - anonimizar dados usuário
         - retencao de dados
         - retenção de dados
         - lgpd backend
         - gdpr backend
-    - path: references/19-mobile-offline-first-push-e-attestation.md
+    - path: references/sub/19-mobile-offline-first-push-e-attestation.md
       triggers:
         - criar app offline-first
         - sincronizacao offline mobile
@@ -221,7 +210,7 @@ metadata:
         - app attest
         - powersync
         - electricsql
-    - path: references/20-ecommerce-marketplace-estoque-e-ledger.md
+    - path: references/sub/20-ecommerce-marketplace-estoque-e-ledger.md
       triggers:
         - criar backend ecommerce
         - criar marketplace
@@ -232,10 +221,10 @@ metadata:
         - livro razão financeiro
         - anti-overselling
         - chargeback backend
-    - path: references/21-pagamentos-pix-e-gateways-br.md
+    - path: references/sub/21-pagamentos-pix-e-gateways-br.md
       triggers:
         - cobrar com pix
-        - integrar pix automatico
+        - integrar pix automático
         - integrar pix automático
         - integrar mercado pago
         - integrar asaas
@@ -248,7 +237,7 @@ metadata:
         - fazer deploy backend
         - criar dockerfile backend
         - configurar logs estruturados
-        - monitorar api producao
+        - monitorar api produção
         - monitorar api produção
         - opentelemetry
         - railway deploy
@@ -256,7 +245,7 @@ metadata:
         - cloud run
 ---
 
-# Construir Backend
+# Construir Backend e APIs
 
 Projete, construa, integre, configure em serviços externos e endureça backends prontos para produção. Execute ponta a ponta: escreva o código, aplique migrações, provisione serviços pela hierarquia **MCP oficial conectado -> CLI/API -> Computer Use** e valide cada critério com evidência executada antes de encerrar.
 
@@ -266,36 +255,41 @@ Projete, construa, integre, configure em serviços externos e endureça backends
 2. **Pergunte só diante de bloqueio real:** no máximo 3 perguntas objetivas quando faltar credencial, provedor pago, regra de negócio incompatível ou confirmação humana obrigatória (login/2FA, gasto pago, ação destrutiva ou virada para `Live`/`Production`).
 3. **Fronteiras:** delegue visual para `criar-sites-e-web-apps`, fix cirúrgico ou TDD pontual para `engenharia-e-codigo-limpo`, auditoria/endurecimento multi-ciclo de backend, billing ou repositório já existente para `cyclic-worker-team` (mantendo o modo multi-agente desta skill restrito a backends em construção ou integração) e ideação para `work-brainstorm`.
 
+## Execução em etapas obrigatórias
+
+Execute toda tarefa em etapas dinâmicas e enxutas compatíveis com o escopo (ex.: contrato e schema -> auth e regras -> integrações/filas -> verificação e `/readyz`, ou recorte proporcional para entregas menores). Cada etapa fecha com gate binário (`PASS`/`CORRIGIR`) baseado em evidência executada; se reprovar, rode loop cirúrgico apenas na etapa em `CORRIGIR` até zerar a falha antes de avançar.
+
 ## 2. Roteamento Mínimo Sob Demanda (22 Módulos)
 
 Carregue **exclusivamente** os módulos exigidos pelo pedido atual; nunca abra módulos fora do escopo:
 
-- **Core, Bancos, Edge e Operação:**
-  - `01-apis-contratos-e-stacks.md`: APIs REST/OpenAPI, RFC 9457, Node/TS e Python.
-  - `02-autenticacao-e-seguranca.md`: Auth (Better Auth/Clerk/OAuth2/JWT), RBAC, anti-IDOR, SSRF, rate limit e TOCTOU.
-  - `03-postgres-supabase-e-neon.md`: PostgreSQL, migrações, `EXPLAIN`, Supabase e Neon.
-  - `04-firebase-convex-e-baas.md`: Firebase (App Check/Firestore/Functions v2/App Hosting), Convex, PocketBase e Appwrite.
-  - `05-cloudflare-edge-e-serverless.md`: Cloudflare Workers/D1/R2/KV/Queues/DO/Hyperdrive e Vercel Fluid Compute.
-  - `06-pagamentos-stripe-e-paypal.md`: Billing seguro, receita de webhook idempotente, Stripe e PayPal.
-  - `21-pagamentos-pix-e-gateways-br.md`: Pix, Pix Automático, Mercado Pago, PagBank, Pagar.me, Asaas e AbacatePay.
-  - `07-filas-cache-storage-e-email.md`: Redis/Upstash, BullMQ/QStash/SQS, DLQ, upload presigned e Resend/Postmark/SES.
-  - `08-tempo-real-e-ia-no-backend.md`: SSE/WebSockets, proxy LLM, Structured Outputs, cotas e RAG com `pgvector`.
-  - `22-observabilidade-docker-e-deploy.md`: Logs JSON, OpenTelemetry, `/healthz`, `/readyz`, Docker multi-stage e Railway/Fly.io/Cloud Run/Render/AWS.
-  - `10-stacks-enterprise-go-php-e-bancos.md`: C#/.NET, Java/Spring, PHP/Laravel, Go, MySQL, SQLite/Turso, MongoDB e SQL Server.
-  - `11-computer-use-e-operacao-em-paineis.md`: Catálogo MCP, CLIs e operação em painéis via Computer Use.
-- **Jogos (carregue apenas o nível do jogo):**
-  - `12-jogos-casuais-turnos-e-economia.md`: Casual, turnos, guest auth, Cloud Save, leaderboards/shadowban, AdMob SSV, IAP e Remote Config.
-  - `13-jogos-multiplayer-tempo-real-web-indie.md`: `.io`, arenas e co-op 2 a 8p (tick fixo, Colyseus v0.18, Durable Objects, WebRTC/WebTransport, Nakama/EOS/UGS/PlayFab, Glicko-2).
-  - `14-jogos-complexos-frotas-mmo-e-liveops.md`: FPS 60+ Hz, Battle Royale, MMO e LiveOps (Agones, Open Match, Hathora/Edgegap/GameLift, UDP, lag compensation, AOI, Zone Servers, anti-duping, Gacha, anti-cheat).
-- **Domínios de Produto (carregue só quando o app exigir):**
-  - `15-saas-b2b-orgs-api-keys-sso-e-flags.md`: Orgs, convites, API keys, SSO SAML/OIDC, SCIM 2.0, entitlements, feature flags e impersonation.
-  - `16-webhooks-saida-e-notificacoes-multicanal.md`: Outbox, webhooks de saída (HMAC, anti-SSRF, circuit breaker) e notificações (Inbox, Push, WhatsApp, SMS).
-  - `17-busca-avancada-hibrida-e-exports.md`: FTS/`pg_trgm`, busca híbrida RRF, Meilisearch/Typesense e exports streaming CSV/XLSX/PDF.
-  - `18-lgpd-gdpr-audit-log-e-ciclo-de-vida-dados.md`: Audit Log append-only, consentimento, anonimização fiscal, DSAR, retenção e Soft Delete.
-  - `19-mobile-offline-first-push-e-attestation.md`: Sync offline-first, Push FCM/APNs, App/Universal Links, forced update `426`, `tus`, Play Integrity/App Attest e exclusão de conta.
-  - `20-ecommerce-marketplace-estoque-e-ledger.md`: Estoque anti-overselling, reservas TTL, cupons, split/escrow, chargeback, ledger partidas dobradas e NF-e/NFS-e.
-- **Modo Autônomo Multi-Agente:**
-  - `09-protocolo-parada-subagentes.md`: Carregue exclusivamente quando o pedido exigir construção autônoma completa com equipe de subagentes (quórum unânime, `clean_streak >= 2`, evidência executada e selo do Juiz Imparcial).
+- **Core de Alta Frequência (`references/`):**
+  - `references/01-apis-contratos-e-stacks.md`: APIs REST/OpenAPI, RFC 9457, Node/TS e Python.
+  - `references/02-autenticacao-e-seguranca.md`: Auth (Better Auth/Clerk/OAuth2/JWT), RBAC, anti-IDOR, SSRF, rate limit e TOCTOU.
+  - `references/03-postgres-supabase-e-neon.md`: PostgreSQL, migrações, `EXPLAIN`, Supabase e Neon.
+  - `references/05-cloudflare-edge-e-serverless.md`: Cloudflare Workers/D1/R2/KV/Queues/DO/Hyperdrive e Vercel Fluid Compute.
+  - `references/06-pagamentos-stripe-e-paypal.md`: Billing seguro, receita de webhook idempotente, Stripe e PayPal.
+  - `references/07-filas-cache-storage-e-email.md`: Redis/Upstash, BullMQ/QStash/SQS, DLQ, upload presigned e Resend/Postmark/SES.
+  - `references/08-tempo-real-e-ia-no-backend.md`: SSE/WebSockets, proxy LLM, Structured Outputs, cotas e RAG com `pgvector`.
+  - `references/22-observabilidade-docker-e-deploy.md`: Logs JSON, OpenTelemetry, `/healthz`, `/readyz`, Docker multi-stage e Railway/Fly.io/Cloud Run/Render/AWS.
+- **Especializadas sob demanda (`references/sub/`):**
+  - `references/sub/04-firebase-convex-e-baas.md`: Firebase (App Check/Firestore/Functions v2/App Hosting), Convex, PocketBase e Appwrite.
+  - `references/sub/10-stacks-enterprise-go-php-e-bancos.md`: C#/.NET, Java/Spring, PHP/Laravel, Go, MySQL, SQLite/Turso, MongoDB e SQL Server.
+  - `references/sub/11-computer-use-e-operacao-em-paineis.md`: Catálogo MCP, CLIs e operação em painéis via Computer Use.
+  - `references/sub/21-pagamentos-pix-e-gateways-br.md`: Pix, Pix Automático, Mercado Pago, PagBank, Pagar.me, Asaas e AbacatePay.
+- **Jogos (`references/sub/`, carregue apenas o nível do jogo):**
+  - `references/sub/12-jogos-casuais-turnos-e-economia.md`: Casual, turnos, guest auth, Cloud Save, leaderboards/shadowban, AdMob SSV, IAP e Remote Config.
+  - `references/sub/13-jogos-multiplayer-tempo-real-web-indie.md`: `.io`, arenas e co-op 2 a 8p (tick fixo, Colyseus v0.18, Durable Objects, WebRTC/WebTransport, Nakama/EOS/UGS/PlayFab, Glicko-2).
+  - `references/sub/14-jogos-complexos-frotas-mmo-e-liveops.md`: FPS 60+ Hz, Battle Royale, MMO e LiveOps (Agones, Open Match, Hathora/Edgegap/GameLift, UDP, lag compensation, AOI, Zone Servers, anti-duping, Gacha, anti-cheat).
+- **Domínios de Produto (`references/sub/`, carregue só quando o app exigir):**
+  - `references/sub/15-saas-b2b-orgs-api-keys-sso-e-flags.md`: Orgs, convites, API keys, SSO SAML/OIDC, SCIM 2.0, entitlements, feature flags e impersonation.
+  - `references/sub/16-webhooks-saida-e-notificacoes-multicanal.md`: Outbox, webhooks de saída (HMAC, anti-SSRF, circuit breaker) e notificações (Inbox, Push, WhatsApp, SMS).
+  - `references/sub/17-busca-avancada-hibrida-e-exports.md`: FTS/`pg_trgm`, busca híbrida RRF, Meilisearch/Typesense e exports streaming CSV/XLSX/PDF.
+  - `references/sub/18-lgpd-gdpr-audit-log-e-ciclo-de-vida-dados.md`: Audit Log append-only, consentimento, anonimização fiscal, DSAR, retenção e Soft Delete.
+  - `references/sub/19-mobile-offline-first-push-e-attestation.md`: Sync offline-first, Push FCM/APNs, App/Universal Links, forced update `426`, `tus`, Play Integrity/App Attest e exclusão de conta.
+  - `references/sub/20-ecommerce-marketplace-estoque-e-ledger.md`: Estoque anti-overselling, reservas TTL, cupons, split/escrow, chargeback, ledger partidas dobradas e NF-e/NFS-e.
+- **Modo Autônomo Multi-Agente (`references/sub/`):**
+  - `references/sub/09-protocolo-parada-subagentes.md`: Carregue exclusivamente quando o pedido exigir construção autônoma completa com equipe de subagentes (quórum unânime, `clean_streak >= 2`, evidência executada e selo do Juiz Imparcial).
 
 ## 3. Invariantes Obrigatórios
 

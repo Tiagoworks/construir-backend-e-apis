@@ -1,8 +1,10 @@
-# Construir Backend
+# Construir Backend e APIs
 
 Pedir um backend genérico para uma IA costuma render código que roda bonito na máquina local e quebra na primeira semana em produção. Faltam validação na borda, filtro de `tenant_id` nas queries, chave de idempotência no webhook de pagamento e índice no banco. Na primeira rajada de tráfego ou reenvio do gateway, o estoque fica negativo, a cobrança Pix dispara duas vezes ou o servidor trava tentando gerar um export dentro da requisição HTTP.
 
-A `construir-backend-e-apis` é uma **Agent Skill** em português do Brasil (padrão aberto `SKILL.md`) que projeta, constrói, provisiona em serviços externos e endurece backends prontos para produção. Ela cobre desde APIs web e SaaS B2B até apps mobile offline-first, e-commerce com Pix e servidores de jogos, carregando apenas os módulos exigidos pela tarefa.
+A `construir-backend-e-apis` é uma **Skill Agent** em português do Brasil (padrão aberto `SKILL.md`) que projeta, constrói, provisiona em serviços externos e endurece backends prontos para produção. Ela cobre desde APIs web e SaaS B2B até apps mobile offline-first, e-commerce com Pix e servidores de jogos, otimizada para economia de janela de contexto (carregamento progressivo), carregando apenas os módulos exigidos pela tarefa.
+
+**Tipo:** Skill Agent (opera em etapas obrigatórias com gates de validação e carregamento progressivo de referências para economizar janela de contexto).
 
 ## Por que entrega backends que aguentam produção
 
@@ -42,29 +44,31 @@ construir-backend-e-apis/
 ├── SKILL.md
 ├── README.md
 ├── LICENSE
+├── .gitignore
 └── references/
     ├── 01-apis-contratos-e-stacks.md
     ├── 02-autenticacao-e-seguranca.md
     ├── 03-postgres-supabase-e-neon.md
-    ├── 04-firebase-convex-e-baas.md
     ├── 05-cloudflare-edge-e-serverless.md
     ├── 06-pagamentos-stripe-e-paypal.md
     ├── 07-filas-cache-storage-e-email.md
     ├── 08-tempo-real-e-ia-no-backend.md
-    ├── 09-protocolo-parada-subagentes.md
-    ├── 10-stacks-enterprise-go-php-e-bancos.md
-    ├── 11-computer-use-e-operacao-em-paineis.md
-    ├── 12-jogos-casuais-turnos-e-economia.md
-    ├── 13-jogos-multiplayer-tempo-real-web-indie.md
-    ├── 14-jogos-complexos-frotas-mmo-e-liveops.md
-    ├── 15-saas-b2b-orgs-api-keys-sso-e-flags.md
-    ├── 16-webhooks-saida-e-notificacoes-multicanal.md
-    ├── 17-busca-avancada-hibrida-e-exports.md
-    ├── 18-lgpd-gdpr-audit-log-e-ciclo-de-vida-dados.md
-    ├── 19-mobile-offline-first-push-e-attestation.md
-    ├── 20-ecommerce-marketplace-estoque-e-ledger.md
-    ├── 21-pagamentos-pix-e-gateways-br.md
-    └── 22-observabilidade-docker-e-deploy.md
+    ├── 22-observabilidade-docker-e-deploy.md
+    └── sub/
+        ├── 04-firebase-convex-e-baas.md
+        ├── 09-protocolo-parada-subagentes.md
+        ├── 10-stacks-enterprise-go-php-e-bancos.md
+        ├── 11-computer-use-e-operacao-em-paineis.md
+        ├── 12-jogos-casuais-turnos-e-economia.md
+        ├── 13-jogos-multiplayer-tempo-real-web-indie.md
+        ├── 14-jogos-complexos-frotas-mmo-e-liveops.md
+        ├── 15-saas-b2b-orgs-api-keys-sso-e-flags.md
+        ├── 16-webhooks-saida-e-notificacoes-multicanal.md
+        ├── 17-busca-avancada-hibrida-e-exports.md
+        ├── 18-lgpd-gdpr-audit-log-e-ciclo-de-vida-dados.md
+        ├── 19-mobile-offline-first-push-e-attestation.md
+        ├── 20-ecommerce-marketplace-estoque-e-ledger.md
+        └── 21-pagamentos-pix-e-gateways-br.md
 ```
 
 ## Instalação e uso
